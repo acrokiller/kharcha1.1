@@ -90,7 +90,6 @@ Changes to the HTML or CSS outside the script do not need this step.
 | File | Purpose |
 | --- | --- |
 | `index.html` | The complete app |
-| `update-csp.py` | Recomputes the script hash in the Content Security Policy after you edit the script |
 | `README.md` | This file |
 
 ## Technical notes
